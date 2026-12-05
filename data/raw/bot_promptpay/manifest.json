@@ -1,0 +1,18 @@
+{
+ "source": "bot_promptpay",
+ "files": [
+  {
+   "name": "2026-12-05.csv.gz",
+   "rows": 12,
+   "sha256": "4775faa388612ccd9d66e38be3e2ed52cfcd15f16f9d77e5b929f5b0f61e0e25",
+   "last_period": "2026-09"
+  }
+ ],
+ "rows": 12,
+ "retrieved_at": "2026-12-05",
+ "license": "Bank of Thailand statistics (verify terms)",
+ "url": "https://app.bot.or.th/BTWS_STAT/statistics/BOTWEBSTAT.aspx?language=ENG&reportID=921",
+ "status": "ok",
+ "sha256": "5b13de3873a223c8dc375bfce6367cf491344c84747efb0e2f880e6ecabdcc5a",
+ "last_period": "2026-09"
+}
