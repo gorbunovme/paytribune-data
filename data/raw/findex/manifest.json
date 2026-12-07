@@ -1,0 +1,18 @@
+{
+ "source": "findex",
+ "files": [
+  {
+   "name": "2026-12-07.csv.gz",
+   "rows": 393492,
+   "sha256": "35e36263e43040225ac5a1ba0e4ea576f23d2e3ac8436cdd4ac09cc542e6e3b8",
+   "last_period": "2024"
+  }
+ ],
+ "rows": 393492,
+ "retrieved_at": "2026-12-07",
+ "license": "World Bank Open Data terms (CC BY 4.0 expected; verify before publishing)",
+ "url": "https://thedocs.worldbank.org/en/doc/be6615202d1f08a25855c8ac2d615122-0050012025/related/GlobalFindexDatabase2025.csv",
+ "status": "ok",
+ "sha256": "9c9a7b7415595b2a5e8bf8b4064d90c505cfc43ce0f8233c12e6347b44cfd5eb",
+ "last_period": "2024"
+}
