@@ -24,13 +24,19 @@
    "rows": 12,
    "sha256": "1d874f5b326572872c6c0451a7383fc5542be0eef30a7fa99ccc8419f3942e10",
    "last_period": "2026-09"
+  },
+  {
+   "name": "2026-12-09.csv.gz",
+   "rows": 12,
+   "sha256": "acb64dad6ed5072dd374b784f565076f15e13df9b8ea6549f0daa64b32893ff0",
+   "last_period": "2026-09"
   }
  ],
- "rows": 48,
- "retrieved_at": "2026-12-08",
+ "rows": 60,
+ "retrieved_at": "2026-12-09",
  "license": "Bank of Thailand statistics (verify terms)",
  "url": "https://app.bot.or.th/BTWS_STAT/statistics/BOTWEBSTAT.aspx?language=ENG&reportID=921",
  "status": "ok",
- "sha256": "e0242d40880dc5284cfc1b17f7fc7ba74b6cae772c12265b3acc03283980bcb1",
+ "sha256": "77e5b98dbf8926e4df9f5f810560bc06f32dc4da98f0eda7ac1a09e334b62b94",
  "last_period": "2026-09"
 }
