@@ -48,13 +48,19 @@
    "rows": 26,
    "sha256": "c2192628ce5d6bb2665208d2a36f99b6caae9df7ec62c8c27a979bd07eeadf59",
    "last_period": "2026-Q3"
+  },
+  {
+   "name": "2026-12-13.csv.gz",
+   "rows": 26,
+   "sha256": "6a790585924a5eaf74edd14b58d945b70bcde16347ce72ea729f59bccbb28c9d",
+   "last_period": "2026-Q3"
   }
  ],
- "rows": 208,
- "retrieved_at": "2026-12-12",
+ "rows": 234,
+ "retrieved_at": "2026-12-13",
  "license": "US Federal Reserve public data (verify terms)",
  "url": "https://www.frbservices.org/wp-content/uploads/20261020-quarterly-3q2026-fednow-ascii.txt",
  "status": "ok",
- "sha256": "efaee5b3ed15253156bae6144f5dac6045a3d658e2036f5487170cb0963cd630",
+ "sha256": "fdb462edbe87182f230ea9394ad59db7d3c17f445baba5468f9f53ea12c7f8e7",
  "last_period": "2026-Q3"
 }
