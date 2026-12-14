@@ -48,13 +48,61 @@
    "rows": 33801,
    "sha256": "2887e93b52bb280e8be69986afce40dea33e712b89373088661f43fd67ac8bc4",
    "last_period": "2024"
+  },
+  {
+   "name": "2026-12-14_cashless.csv.gz",
+   "rows": 16869,
+   "sha256": "fc9bc3483f5bf9e0da6e508af04bda92adead74a74fd42c528268a4060de5dc0",
+   "last_period": "2024"
+  },
+  {
+   "name": "2026-12-14_ct1.csv.gz",
+   "rows": 62347,
+   "sha256": "9ee92c71bebe04face5cca0c1a961e374adca969a2d5bfb5f5a1bbe40c0fe61c",
+   "last_period": "2024"
+  },
+  {
+   "name": "2026-12-14_ct2.csv.gz",
+   "rows": 20313,
+   "sha256": "533952e76bdb8e6e88e22760b3a9de8f32cd4bc164c432fa45a0956e31a2138c",
+   "last_period": "2024"
+  },
+  {
+   "name": "2026-12-14_devices.csv.gz",
+   "rows": 3154,
+   "sha256": "71229051105876cf63da68359fc94a8eef84c2fdde89cf6afc009174b7eb09f0",
+   "last_period": "2024"
+  },
+  {
+   "name": "2026-12-14_institut.csv.gz",
+   "rows": 7296,
+   "sha256": "17a36eec5264f79ae2768af80886501c151a33f5b76f6e83ed29b9a67966d4ed",
+   "last_period": "2024"
+  },
+  {
+   "name": "2026-12-14_macro.csv.gz",
+   "rows": 8064,
+   "sha256": "3b2aa68ec99961b5b1a61084638ac019a0519cbd0e8b2da3c86ad0beae5f6f33",
+   "last_period": "2024"
+  },
+  {
+   "name": "2026-12-14_particip.csv.gz",
+   "rows": 22538,
+   "sha256": "5e6a5267eae0bd47f0eadaeb298a5f542a5e6b9d6d00fbf429c87903adbfaed0",
+   "last_period": "2024"
+  },
+  {
+   "name": "2026-12-14_systems.csv.gz",
+   "rows": 33801,
+   "sha256": "58e018579f72959fc4707373bb873ebbfe559c384a2eebc3ada3d94b8735de5f",
+   "last_period": "2024"
   }
  ],
- "rows": 174382,
- "retrieved_at": "2026-12-07",
+ "rows": 348764,
+ "retrieved_at": "2026-12-14",
  "license": "BIS data terms: https://www.bis.org/terms_conditions.htm (verify before publishing)",
  "url": "https://stats.bis.org/api/v2/",
  "status": "ok",
- "sha256": "42a0085c9e06d1a1bb2b1997c996245d89db5af67c173a3b85d4fd47f0c89bcf",
+ "sha256": "3e88a678dbc559855b157390386db0207e72651534ef2526f9c60787faa7432d",
  "last_period": "2024"
 }
