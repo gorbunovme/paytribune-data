@@ -84,13 +84,19 @@
    "rows": 98,
    "sha256": "aa3b5aaa215d86f5ec1e9d64ea7f44d57e7eac6575f5ae81d89bf08846a04b9d",
    "last_period": "2026-11"
+  },
+  {
+   "name": "2026-12-19.csv.gz",
+   "rows": 122,
+   "sha256": "95bd1aef4e03e38d405928cb12f2c5d9351d9342d1a48f826b367fa1fc77f46d",
+   "last_period": "2026-11"
   }
  ],
- "rows": 1660,
- "retrieved_at": "2026-12-18",
+ "rows": 1782,
+ "retrieved_at": "2026-12-19",
  "license": "BCB open data (Dados Abertos, CC BY 4.0 per dadosabertos.bcb.gov.br; verify)",
  "url": "https://olinda.bcb.gov.br/olinda/servico/Pix_DadosAbertos/versao/v1/aplicacao#!/recursos/EstatisticasTransacoesPix",
  "status": "ok",
- "sha256": "a546626925bd67fdcb1504d760f6f02e31cd515c652e49e26a4e1f428f1f8d17",
+ "sha256": "323a16e4aa66001bd57563ce59ebd408299852d9aa4d7a70229ed539ef7230de",
  "last_period": "2026-11"
 }
