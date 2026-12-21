@@ -12,13 +12,19 @@
    "rows": 393492,
    "sha256": "f4c76c4ca5ec15765201bed176855802bd7b4980f34176d65a6227ec45af378d",
    "last_period": "2024"
+  },
+  {
+   "name": "2026-12-21.csv.gz",
+   "rows": 393492,
+   "sha256": "1ba81a5dd0bbba40fc91a10396ee98e64017a6d819a8a06d85de72c2224e6505",
+   "last_period": "2024"
   }
  ],
- "rows": 786984,
- "retrieved_at": "2026-12-14",
+ "rows": 1180476,
+ "retrieved_at": "2026-12-21",
  "license": "World Bank Open Data terms (CC BY 4.0 expected; verify before publishing)",
  "url": "https://thedocs.worldbank.org/en/doc/be6615202d1f08a25855c8ac2d615122-0050012025/related/GlobalFindexDatabase2025.csv",
  "status": "ok",
- "sha256": "1a359a17e5a608ccee134777cdf7fd7283a565a49d4670e01e67f64ab3bfcf69",
+ "sha256": "e3f5fae7924f703d5a50155c79ee5cab1dfb1009522e788b221f7fd9c586e052",
  "last_period": "2024"
 }
